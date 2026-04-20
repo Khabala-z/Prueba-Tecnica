@@ -1,4 +1,4 @@
-# Prueba Técnica - Gestión de Usuarios con Laravel & Filament
+# Prueba Técnica
 
 Este proyecto ha sido desarrollado como parte de mi evaluación técnica para la posición de **Desarrollador Backend Junior**. El objetivo principal es demostrar mis habilidades en el desarrollo con Laravel y la implementación de interfaces administrativas modernas con Filament.
 
